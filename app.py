@@ -758,7 +758,10 @@ with tab4:
         if val == 'Existing Customer':  return 'color:#00dd80'
         return ''
 
-    styled = filtered[display_cols].head(n_rows).style.applymap(color_attrition, subset=['Attrition_Flag'])
+    try:
+        styled = filtered[display_cols].head(n_rows).style.map(color_attrition, subset=['Attrition_Flag'])
+    except AttributeError:
+        styled = filtered[display_cols].head(n_rows).style.applymap(color_attrition, subset=['Attrition_Flag'])
     st.dataframe(styled, use_container_width=True, height=450)
 
     # Summary stats
