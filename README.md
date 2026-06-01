@@ -18,7 +18,7 @@
 
 ## 🚀 Live Demo
 
-> Run locally with `streamlit run app.py`
+https://churnlens-eh5ltyjuxwsrurlzsppvkt.streamlit.app/
 
 ---
 
