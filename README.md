@@ -24,7 +24,13 @@ https://churnlens-eh5ltyjuxwsrurlzsppvkt.streamlit.app/
 
 ## 📸 Screenshots
 
-> *(Add your screenshots here after running the app)*
+> *(<img width="1920" height="1080" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/493efbd2-6fd5-4d17-a48d-6c661f2fb12c" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-02 034127" src="https://github.com/user-attachments/assets/d6804eb3-88c0-4dee-8a01-e4eee8207ae9" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-02 034150" src="https://github.com/user-attachments/assets/9497e0f7-1fee-4162-a35d-c10f5c623ac4" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-02 034216" src="https://github.com/user-attachments/assets/c879ecf6-5a08-4454-a9c4-9e242f00e7f6" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-02 034235" src="https://github.com/user-attachments/assets/2d790c09-5544-4e71-bfaf-ddc6a4e1e8e2" />
+<img width="1920" height="1080" alt="Screenshot 2026-06-02 034253" src="https://github.com/user-attachments/assets/40383db9-ccb7-4620-8b13-36c7e9ffd95b" />
+)*
 
 ---
 
